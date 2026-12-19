@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\AOC2026\\Day1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCFED86A-E6DA-4F98-A554-1E7BF89A8399}|Day1.csproj|d:\\projects\\aoc2026\\day1\\day1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCFED86A-E6DA-4F98-A554-1E7BF89A8399}|Day1.csproj|solutionrelative:day1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C929B1D-1DBB-4DD0-BAE4-CFFFB00A7EAC}|..\\Day1UnitTests\\Day1UnitTests.csproj|d:\\projects\\aoc2026\\day1unittests\\day1unittest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Day1UnitTest.cs",
+              "DocumentMoniker": "D:\\Projects\\AOC2026\\Day1UnitTests\\Day1UnitTest.cs",
+              "RelativeDocumentMoniker": "..\\Day1UnitTests\\Day1UnitTest.cs",
+              "ToolTip": "D:\\Projects\\AOC2026\\Day1UnitTests\\Day1UnitTest.cs",
+              "RelativeToolTip": "..\\Day1UnitTests\\Day1UnitTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:47:08.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Day1.cs",
+              "DocumentMoniker": "D:\\Projects\\AOC2026\\Day1\\Day1.cs",
+              "RelativeDocumentMoniker": "Day1.cs",
+              "ToolTip": "D:\\Projects\\AOC2026\\Day1\\Day1.cs",
+              "RelativeToolTip": "Day1.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowCAAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:43:29.045Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
